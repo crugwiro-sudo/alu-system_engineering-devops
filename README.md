@@ -1,6 +1,6 @@
 # ssh
 
-Scripts and configuration for working with SSH keys and servers.
+scripts and configuration for working with SSH keys and servers.
 
 - 0-use_a_private_key: connects to the server as ubuntu using the key ~/.ssh/school
 - 1-create_ssh_key_pair: creates a 4096-bit RSA key pair named school with the passphrase betty
